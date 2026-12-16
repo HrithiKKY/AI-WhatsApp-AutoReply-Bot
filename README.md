@@ -152,7 +152,7 @@ python 03_bot.py
 ## 🔮 Future Improvements
 
 - Support multiple selected contacts.
-- Improve message detection and parsing.
+- Improve message detection.
 - Add persistent duplicate-message tracking.
 - Add a graphical user interface.
 - Add configurable reply personalities.

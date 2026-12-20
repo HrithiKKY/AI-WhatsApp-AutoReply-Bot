@@ -158,7 +158,6 @@ python 03_bot.py
 - Add configurable reply personalities.
 - Add logging and error monitoring.
 - Improve message filtering and conversation handling.
-- Explore official messaging API integration.
 
 ## 👨‍💻 Developer
 
